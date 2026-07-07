@@ -1,0 +1,188 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("/assets/fonts/Fraunces.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --font-display: "Fraunces", serif;
+    --font-body: "General Sans", sans-serif;
+    --font-mono: "Geist Mono", monospace;
+    --radius: 1rem;
+
+    /* Luxury black & gold — warm white showroom */
+    --background: 0.98 0.002 95;
+    --foreground: 0.28 0.005 50;
+    --card: 1.0 0 0;
+    --card-foreground: 0.28 0.005 50;
+    --popover: 1.0 0 0;
+    --popover-foreground: 0.28 0.005 50;
+
+    --primary: 0.74 0.16 85;
+    --primary-foreground: 1.0 0 0;
+
+    --secondary: 0.16 0.005 50;
+    --secondary-foreground: 0.98 0.002 95;
+    --muted: 0.96 0.004 90;
+    --muted-foreground: 0.45 0.01 75;
+
+    --accent: 0.92 0.05 90;
+    --accent-foreground: 0.2 0.01 50;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.9 0.02 85;
+    --input: 0.9 0.02 85;
+    --ring: 0.74 0.16 85;
+
+    --chart-1: 0.74 0.16 85;
+    --chart-2: 0.16 0.005 50;
+    --chart-3: 0.92 0.05 90;
+    --chart-4: 0.82 0.12 75;
+    --chart-5: 0.45 0.01 75;
+
+    --sidebar: 0.98 0.002 95;
+    --sidebar-foreground: 0.28 0.005 50;
+    --sidebar-primary: 0.74 0.16 85;
+    --sidebar-primary-foreground: 1.0 0 0;
+    --sidebar-accent: 0.92 0.05 90;
+    --sidebar-accent-foreground: 0.2 0.01 50;
+    --sidebar-border: 0.9 0.02 85;
+    --sidebar-ring: 0.74 0.16 85;
+
+    /* Gradient tokens */
+    --gradient-gold: linear-gradient(
+      135deg,
+      oklch(0.74 0.16 85),
+      oklch(0.82 0.12 75)
+    );
+    --gradient-subtle: linear-gradient(
+      180deg,
+      oklch(0.98 0.002 95),
+      oklch(0.96 0.004 90)
+    );
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    /* Premium black sections — gold-on-black luxury */
+    --background: 0.16 0.005 50;
+    --foreground: 0.96 0.004 90;
+    --card: 0.2 0.006 50;
+    --card-foreground: 0.96 0.004 90;
+    --popover: 0.2 0.006 50;
+    --popover-foreground: 0.96 0.004 90;
+
+    --primary: 0.74 0.16 85;
+    --primary-foreground: 0.16 0.005 50;
+
+    --secondary: 0.92 0.05 90;
+    --secondary-foreground: 0.2 0.01 50;
+    --muted: 0.22 0.006 50;
+    --muted-foreground: 0.7 0.02 80;
+
+    --accent: 0.74 0.16 85;
+    --accent-foreground: 0.16 0.005 50;
+
+    --destructive: 0.65 0.19 22;
+    --destructive-foreground: 0.16 0.005 50;
+
+    --border: 0.3 0.01 50;
+    --input: 0.3 0.01 50;
+    --ring: 0.74 0.16 85;
+
+    --chart-1: 0.74 0.16 85;
+    --chart-2: 0.92 0.05 90;
+    --chart-3: 0.82 0.12 75;
+    --chart-4: 0.7 0.02 80;
+    --chart-5: 0.45 0.01 75;
+
+    --sidebar: 0.16 0.005 50;
+    --sidebar-foreground: 0.96 0.004 90;
+    --sidebar-primary: 0.74 0.16 85;
+    --sidebar-primary-foreground: 0.16 0.005 50;
+    --sidebar-accent: 0.22 0.006 50;
+    --sidebar-accent-foreground: 0.96 0.004 90;
+    --sidebar-border: 0.3 0.01 50;
+    --sidebar-ring: 0.74 0.16 85;
+
+    --gradient-gold: linear-gradient(
+      135deg,
+      oklch(0.74 0.16 85),
+      oklch(0.82 0.12 75)
+    );
+    --gradient-subtle: linear-gradient(
+      180deg,
+      oklch(0.16 0.005 50),
+      oklch(0.2 0.006 50)
+    );
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+  .glass {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(201, 162, 39, 0.2);
+  }
+  .dark .glass {
+    background: rgba(17, 17, 17, 0.55);
+    border: 1px solid rgba(201, 162, 39, 0.25);
+  }
+  .soft-shadow {
+    box-shadow: 0 4px 24px rgba(17, 17, 17, 0.08);
+  }
+  .dark .soft-shadow {
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  }
+  .elevated-shadow {
+    box-shadow: 0 12px 40px rgba(17, 17, 17, 0.12);
+  }
+  .dark .elevated-shadow {
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  }
+  .text-gradient-gold {
+    background: var(--gradient-gold);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .bg-gradient-gold {
+    background: var(--gradient-gold);
+  }
+}

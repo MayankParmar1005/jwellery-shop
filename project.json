@@ -1,0 +1,26 @@
+{
+  "overview": "A luxury jewellery showroom website for GUJARAT GOLD featuring a black-and-gold theme, elegant collections, showroom gallery, testimonials, and contact information.",
+  "features": [
+    "Sticky transparent navbar with smooth scroll navigation",
+    "Large hero section with luxury jewellery imagery",
+    "Eight collection category cards with hover animations",
+    "Featured collection with Price on Request product cards",
+    "About section with animated counters",
+    "Showroom image gallery with lighting effects",
+    "Testimonial cards with five-star ratings",
+    "Contact section with WhatsApp button and map placeholder",
+    "Floating WhatsApp button and back-to-top button",
+    "Fully responsive mobile-first luxury design"
+  ],
+  "category": "showcase",
+  "tags": [
+    "jewellery",
+    "luxury",
+    "showroom",
+    "gold",
+    "diamond",
+    "brand",
+    "marketing"
+  ],
+  "last_updated": "2026-07-06T09:59:58.679Z"
+}
