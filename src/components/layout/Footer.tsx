@@ -46,7 +46,7 @@ export function Footer() {
           </div>
           <p className="max-w-xs text-sm leading-relaxed text-secondary-foreground/70">
             {brand.tagline}. Handcrafted gold and diamond jewellery from the
-            heart of Surat, Gujarat — since {brand.established}.
+            heart of Ahmedabad, Gujarat — since {brand.established}.
           </p>
           <ul className="space-y-2 pt-2 text-sm text-secondary-foreground/80">
             <li className="flex items-start gap-2">
@@ -162,7 +162,7 @@ export function Footer() {
           <p>
             © {year} {brand.name}. All rights reserved.
           </p>
-          <p>
+          {/* <p>
             Built with love using{" "}
             <a
               href={`https://caffeine.ai?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(
@@ -177,7 +177,7 @@ export function Footer() {
             >
               caffeine.ai
             </a>
-          </p>
+          </p> */}
         </div>
       </div>
     </footer>

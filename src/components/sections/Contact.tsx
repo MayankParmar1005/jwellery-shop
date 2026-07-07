@@ -19,8 +19,7 @@ import { SiWhatsapp } from "react-icons/si";
  *  - WHATSAPP_NUMBER  → src/lib/site-data.ts (currently "9198XXXXXXX")
  *  - PHONE_DISPLAY    → real showroom phone (currently "+91 98XXX XXXXX")
  *  - EMAIL_DISPLAY    → real contact email (currently "contact@gujaratgold.com")
- *  - MAP_IMAGE        → swap /assets/generated/map-placeholder.dim_1024x768.jpg
- *                       with a real Google Maps embed iframe.
+ *  - MAP_IMAGE        → replaced below with a real Google Maps embed iframe.
  *  - The address below is the Ahmedabad / Maninagar showroom per the brief.
  */
 
@@ -30,10 +29,6 @@ const PHONE_HREF = "+9198XXXXXXX";
 
 // PLACEHOLDER — replace with the real contact email address.
 const EMAIL_DISPLAY = "contact@gujaratgold.com";
-
-// PLACEHOLDER — replace with a real Google Maps embed (iframe) for the
-// Maninagar, Ahmedabad showroom. This stylized image is a stand-in.
-const MAP_IMAGE = "/assets/generated/map-placeholder.dim_1024x768.jpg";
 
 // Full showroom address per brief (Ahmedabad / Maninagar).
 const ADDRESS_LINES = [
@@ -174,23 +169,20 @@ export function Contact() {
             <h3 className="font-display text-sm font-semibold uppercase tracking-[0.2em] text-primary">
               Find Us
             </h3>
-            {/* PLACEHOLDER — replace MAP_IMAGE with a real Google Maps embed iframe. */}
             <div className="relative overflow-hidden rounded-2xl border border-primary/30 soft-shadow">
-              <img
-                src={MAP_IMAGE}
-                alt="Stylized map showing the GUJARAT GOLD showroom location in Maninagar, Ahmedabad"
-                width={1024}
-                height={768}
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d235046.06726812237!2d72.30169288671875!3d23.0019231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e85cbff0556a7%3A0xce3707f97a35e9be!2sGUJARAT%20GOLD!5e0!3m2!1sen!2sin!4v1783410124316!5m2!1sen!2sin"
+                width="600"
+                height="450"
                 loading="lazy"
-                className="aspect-[4/3] w-full object-cover"
+                referrerPolicy="strict-origin-when-cross-origin"
+                allowFullScreen
+                title="GUJARAT GOLD showroom location on Google Maps"
+                className="aspect-[4/3] w-full border-0"
               />
-              <span className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-xs font-medium uppercase tracking-[0.2em] text-primary/0">
-                {/* invisible spacer for layout balance */}
-              </span>
             </div>
             <figcaption className="text-xs text-secondary-foreground/50">
-              Stylized map placeholder — replace with a live Google Maps embed
-              of Prism Complex, Maninagar, Ahmedabad.
+              Google Maps location for GUJARAT GOLD.
             </figcaption>
           </figure>
 

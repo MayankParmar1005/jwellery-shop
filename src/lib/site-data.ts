@@ -53,21 +53,21 @@ export const brand = {
   tagline: "Heritage Crafted in Gold & Diamond",
   established: 1985,
   address: {
-    line1: "Ring Road, Near Poddar School",
-    line2: "Parvat Patia, Surat",
-    city: "Gujarat 395008",
+    line1: "GF, Shop No. 3 & 4, Prism Complex,",
+    line2: "Kankariya Road, Shahalam Tolnaka, Kankaria, Maninagar,",
+    city: "Ahmedabad, Gujarat 380028",
     country: "India",
   },
   phone: "+91 261 245 6789",
   email: "care@gujaratgold.in",
-  mapUrl: "https://maps.google.com/?q=Surat+Gujarat+Jewellery+Showroom",
+  mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d235046.06726812237!2d72.30169288671875!3d23.0019231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e85cbff0556a7%3A0xce3707f97a35e9be!2sGUJARAT%20GOLD!5e0!3m2!1sen!2sin!4v1783409867279!5m2!1sen!2sin",
 };
 
 /**
  * PLACEHOLDER — replace with the real WhatsApp business number (digits only, country code prefix).
  * Format: country code + number, no plus sign. e.g. 919876543210
  */
-export const WHATSAPP_NUMBER = "9198XXXXXXX";
+export const WHATSAPP_NUMBER = "919898948827";
 
 export const WHATSAPP_MESSAGE =
   "Hello GUJARAT GOLD, I'd like to enquire about your jewellery collections.";
